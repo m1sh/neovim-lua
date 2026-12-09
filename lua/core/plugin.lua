@@ -57,6 +57,10 @@ return require('packer').startup(function(use)
   use 'onsails/lspkind.nvim'
   use 'jwalton512/vim-blade'
   use 'posva/vim-vue'
+  use {
+    'folke/persistence.nvim',
+    config = function() require('persistence').setup() end
+  }
 
   -- Automatically set up your configuration after cloning packer.nvim
   -- Put this at the end after all plugins

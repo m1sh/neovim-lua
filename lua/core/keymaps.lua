@@ -23,8 +23,10 @@ keymap.set('n', '<leader>q', '<cmd>quit<cr>', {remap = false})
 keymap.set('n', '<leader>m', '<cmd>bn<cr>', {remap = false})
 keymap.set('n', '<leader>n', '<cmd>bp<cr>', {remap = false})
 keymap.set('n', '<leader>c', '<cmd>bd!<cr>', {remap = false})
-
 keymap.set('', '<leader>c', '<cmd>bd<cr>', {remap = false})
+
+keymap.set('n', '<leader>l', function() require('persistence').load() end)
+keymap.set('n', '<leader>ll', function() require('persistence').load({ last = true }) end)
 
 keymap.set('v', '>', '<gv', {remap = false})
 keymap.set('v', '<', '>gv', {remap = false})

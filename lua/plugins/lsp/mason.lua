@@ -16,6 +16,7 @@ mason_lspconfig.setup({
     'unocss',
     'ts_ls',
     'lua_ls',
-    'intelephense'
+    'intelephense',
+    'jsonls'
   }
 })
